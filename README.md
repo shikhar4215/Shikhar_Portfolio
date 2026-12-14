@@ -1,36 +1,63 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shikhar Shah · Portfolio
 
-## Getting Started
+Personal portfolio site for a data analyst. Built with Next.js 16 (App Router), Tailwind CSS 4 and TypeScript, made for Vercel.
 
-First, run the development server:
+- Sections: Hero, About + skills, Projects (cards + case study pages), Experience timeline + resume PDF, Contact form
+- Light/dark mode (remembers the visitor's choice, follows the system by default)
+- Subtle scroll animations that switch off for people who prefer reduced motion
+- SEO: page titles and descriptions, Open Graph image generated from your data, sitemap.xml, robots.txt
+
+## Edit the content
+
+Everything lives in **`src/data/portfolio.ts`**: name, links, bio, skills, experience, education and projects.
+
+**Add a project:** copy one object in the `projects` array, change the `slug` (it becomes the URL `/projects/<slug>`), and put its images in `public/projects/`. The card and the case study page are created automatically.
+
+**Add your photo:** save a square photo as `public/photo.jpg` and set `photo: "/photo.jpg"` in `profile`. Until then the site shows your initials.
+
+**Update the resume:** replace `public/Shikhar_Shah_Resume.pdf` (keep the same name).
+
+## Run it locally
+
+Needs Node.js 20.9 or newer.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build check
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Contact form (Formspree, free)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Sign up at https://formspree.io and create a form. Copy its ID (the part after `formspree.io/f/`).
+2. Locally: copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_FORMSPREE_ID`.
+3. On Vercel: Project → Settings → Environment Variables → add `NEXT_PUBLIC_FORMSPREE_ID`, then redeploy.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Without an ID, the form still works by opening the visitor's email app with the message filled in.
 
-## Learn More
+## Deploy to Vercel
 
-To learn more about Next.js, take a look at the following resources:
+1. Push this folder to a GitHub repository.
+2. Go to https://vercel.com/new, sign in with GitHub, and import the repository. Vercel detects Next.js; keep the defaults.
+3. Add the environment variables:
+   - `NEXT_PUBLIC_FORMSPREE_ID`: your Formspree form ID
+   - `NEXT_PUBLIC_SITE_URL`: your live URL, e.g. `https://shikhar-shah.vercel.app` (used for SEO and the social preview image)
+4. Click **Deploy**. Every push to `main` redeploys automatically, and pull requests get preview links.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+To use a custom domain: Vercel project → Settings → Domains.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project structure
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+src/
+  app/
+    page.tsx                  home page (all sections)
+    projects/[slug]/page.tsx  case study page
+    opengraph-image.tsx       social preview image
+    sitemap.ts, robots.ts     SEO
+  components/                 Hero, About, Projects, Experience, Contact, ...
+  data/portfolio.ts           ALL content
+public/
+  projects/                   project images
+  Shikhar_Shah_Resume.pdf
+```
