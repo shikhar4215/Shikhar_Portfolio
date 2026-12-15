@@ -26,6 +26,7 @@ export default function About() {
             {about.map((p) => (
               <p key={p.slice(0, 20)}>{p}</p>
             ))}
+            <p className="text-base">{profile.workAuth}</p>
           </div>
         </Reveal>
       </div>
