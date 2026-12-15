@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { profile, projects } from "@/data/portfolio";
 
-const base = process.env.NEXT_PUBLIC_SITE_URL ?? profile.siteUrl;
+const base = profile.siteUrl;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

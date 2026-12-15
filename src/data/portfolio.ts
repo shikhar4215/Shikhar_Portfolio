@@ -35,7 +35,10 @@ export const profile = {
   resume: "/Shikhar_Shah_Resume.pdf",
   /** Put a square photo at /public/photo.jpg and set this to "/photo.jpg". */
   photo: "/photo.jpg" as string | null,
-  siteUrl: "https://shikhar-shah.vercel.app",
+  /** Live URL for SEO tags. Uses NEXT_PUBLIC_SITE_URL, else Vercel's production domain automatically. */
+  siteUrl:
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
   workAuth: "Eligible for CPT and up to three years of OPT/STEM OPT. No sponsorship required.",
 };
 

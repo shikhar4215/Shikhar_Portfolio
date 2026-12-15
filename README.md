@@ -41,7 +41,7 @@ Without an ID, the form still works by opening the visitor's email app with the 
 2. Go to https://vercel.com/new, sign in with GitHub, and import the repository. Vercel detects Next.js; keep the defaults.
 3. Add the environment variables:
    - `NEXT_PUBLIC_FORMSPREE_ID`: your Formspree form ID
-   - `NEXT_PUBLIC_SITE_URL`: your live URL, e.g. `https://shikhar-shah.vercel.app` (used for SEO and the social preview image)
+   - `NEXT_PUBLIC_SITE_URL` (optional): only needed for a custom domain. Otherwise the Vercel production URL is used for SEO automatically.
 4. Click **Deploy**. Every push to `main` redeploys automatically, and pull requests get preview links.
 
 To use a custom domain: Vercel project → Settings → Domains.

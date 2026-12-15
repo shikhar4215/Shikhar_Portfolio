@@ -10,7 +10,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "sw
 const description = `${profile.role} working in SQL, Python and Power BI. ${profile.tagline}`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? profile.siteUrl),
+  metadataBase: new URL(profile.siteUrl),
   title: { default: `${profile.name} · ${profile.role}`, template: `%s · ${profile.name}` },
   description,
   authors: [{ name: profile.name, url: profile.github }],
