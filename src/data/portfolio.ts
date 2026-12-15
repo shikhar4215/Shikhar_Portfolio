@@ -39,7 +39,6 @@ export const profile = {
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ||
     (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
-  workAuth: "Eligible for CPT and up to three years of OPT/STEM OPT. No sponsorship required.",
 };
 
 export const about = [
