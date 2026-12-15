@@ -34,7 +34,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/ssh24",
   resume: "/Shikhar_Shah_Resume.pdf",
   /** Put a square photo at /public/photo.jpg and set this to "/photo.jpg". */
-  photo: null as string | null,
+  photo: "/photo.jpg" as string | null,
   siteUrl: "https://shikhar-shah.vercel.app",
   workAuth: "Eligible for CPT and up to three years of OPT/STEM OPT. No sponsorship required.",
 };
