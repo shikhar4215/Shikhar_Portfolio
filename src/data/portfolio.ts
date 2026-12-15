@@ -45,7 +45,7 @@ export const profile = {
 export const about = [
   "I spent two years as a senior technical support advisor at Concentrix, where most of the job was finding the root cause in incomplete data and then explaining it to someone who didn't want a lecture. Across 3,500+ cases a year, spotting recurring patterns helped cut customer complaints by 10%.",
   "Now I do the same thing with bigger datasets. My projects cover logistics and sports analytics: survey-weighted SQL on 570K freight shipments, a causal model of minor league giveaways, and an LLM pipeline that turns job postings into structured data. I care about reconciling every number back to its source before it goes on a dashboard.",
-  "I'm completing an M.S. in Data Science & Artificial Intelligence at Campbellsville University (expected August 2027), and I'm looking for data analyst roles and internships.",
+  "I'm completing an M.S. in Data Science & Artificial Intelligence at Campbellsville University (expected May 2027), and I'm looking for data analyst roles and internships.",
 ];
 
 export const skills: { group: string; items: string[] }[] = [
@@ -93,7 +93,7 @@ export const education = [
   {
     degree: "M.S., Data Science & Artificial Intelligence",
     school: "Campbellsville University, Louisville, KY",
-    period: "Jul 2025 – Aug 2027 (expected)",
+    period: "Jul 2025 – May 2027 (expected)",
   },
   {
     degree: "Graduate Certificate, Web Design & Development (GPA 3.7)",
