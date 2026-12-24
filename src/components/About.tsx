@@ -10,7 +10,7 @@ export default function About() {
       <div className="grid gap-10 md:grid-cols-[220px_1fr]">
         <Reveal>
           {profile.photo ? (
-            <Image src={profile.photo} alt={`Photo of ${profile.name}`} width={440} height={440} priority={false} className="aspect-square w-44 rounded-2xl border border-line object-cover md:w-full" />
+            <Image src={profile.photo} alt={`Photo of ${profile.name}`} width={560} height={720} className="aspect-[7/9] w-44 rounded-2xl border border-line object-cover md:w-full" />
           ) : (
             <div
               role="img"
