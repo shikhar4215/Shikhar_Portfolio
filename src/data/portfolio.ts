@@ -33,8 +33,8 @@ export const profile = {
   github: "https://github.com/shikhar4215",
   linkedin: "https://www.linkedin.com/in/ssh24",
   resume: "/Shikhar_Shah_Resume.pdf",
-  /** Put a square photo at /public/photo.jpg and set this to "/photo.jpg". */
-  photo: "/photo.jpg" as string | null,
+  /** Square photo in /public. Set to null to show initials instead. */
+  photo: "/shikhar-shah.jpg" as string | null,
   /** Live URL for SEO tags. Uses NEXT_PUBLIC_SITE_URL, else Vercel's production domain automatically. */
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ||

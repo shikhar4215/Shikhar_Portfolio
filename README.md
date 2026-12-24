@@ -13,7 +13,7 @@ Everything lives in **`src/data/portfolio.ts`**: name, links, bio, skills, exper
 
 **Add a project:** copy one object in the `projects` array, change the `slug` (it becomes the URL `/projects/<slug>`), and put its images in `public/projects/`. The card and the case study page are created automatically.
 
-**Add your photo:** save a square photo as `public/photo.jpg` and set `photo: "/photo.jpg"` in `profile`. Until then the site shows your initials.
+**Add your photo:** put a square photo in `public/` (currently `shikhar-shah.jpg`) and set `photo` in `profile` to its path. Set it to `null` to show your initials instead.
 
 **Update the resume:** replace `public/Shikhar_Shah_Resume.pdf` (keep the same name).
 
